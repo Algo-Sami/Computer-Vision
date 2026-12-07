@@ -1,28 +1,68 @@
-# Computer Vision
+# Image Processing System Using Python and OpenCV
 
-A collection of 17 hands-on projects covering the full computer vision pipeline, from basics to advanced robotics applications.
+## Introduction
+This project demonstrates fundamental image-processing techniques using Python and OpenCV. It allows users to load images, apply different processing operations, and save the results.
 
-## Projects
-1. Image Processing
-2. Color Detection
-3. Edge Detection
-4. Shape Detection
-5. Image Filtering
-6. Digit Recognition
-7. Image Classification
-8. Object Detection
-9. Custom Object Detection
-10. Real-Time Detection
-11. Object Tracking
-12. Gesture Recognition
-13. Pose Detection
-14. Image Captioning
-15. Visual Question Answering
-16. Scene Segmentation
-17. Visual SLAM
+## Technologies Used
+- Python
+- OpenCV
+- NumPy
+- Matplotlib
 
-## Tech Stack
-Python, OpenCV, NumPy, PyTorch / TensorFlow
+## Features
+1. Load images.
+2. Resize and crop images.
+3. Convert images to grayscale.
+4. Convert BGR images to HSV.
+5. Separate Hue, Saturation, and Value channels.
+6. Apply Gaussian blur.
+7. Apply binary thresholding.
+8. Detect edges using the Canny algorithm.
+9. Save processed images.
+10. Display visual comparisons.
 
-## Author
-Sami Ullah
+## Project Structure
+```text
+01-Image-Processing/
+├── data/
+├── outputs/
+├── src/
+│   └── image_processor.py
+├── main.py
+├── requirements.txt
+└── README.md
+```
+
+## How to Run
+
+1. Clone or download the repository.
+2. Activate your Python virtual environment.
+3. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Place an image inside the `data` folder.
+5. Update the image path in `main.py`.
+6. Run:
+
+```bash
+python main.py
+```
+
+7. Check the `outputs` folder for processed images.
+
+## Learning Outcomes
+- Understanding basic image processing.
+- Working with image color spaces.
+- Understanding image filtering.
+- Learning thresholding techniques.
+- Understanding edge detection.
+- Organizing Python code into reusable functions.
+
+## Future Improvements
+- Real-time webcam processing.
+- Interactive threshold adjustment.
+- Object and color detection.
+- Integration with a robotic vision system.
